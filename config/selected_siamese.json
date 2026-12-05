@@ -1,0 +1,14 @@
+{
+  "run_id": "config_055",
+  "best_parameters": {
+    "lr": 0.0003,
+    "alpha": 0.7,
+    "beta": 0.3,
+    "tversky_weight": 0.5,
+    "bce_pos_weight": 1,
+    "threshold": 0.3
+  },
+  "source": "User-supplied final experiment manifest excerpt; run ID matched to grid definition.",
+  "selection": "Training-only grid search: mean patient Dice on the 10 internal scoring patients.",
+  "final_output_folder": "training_best_params (script default; actual historical folder name not verified)"
+}

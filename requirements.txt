@@ -1,0 +1,7 @@
+# Install a CUDA-enabled PyTorch build appropriate for your GPU before training.
+torch
+numpy
+nibabel
+scipy
+matplotlib
+surfa
